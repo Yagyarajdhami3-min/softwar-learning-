@@ -1,5 +1,7 @@
-price = 100
-discount = 20
-final_price = price - discount
+number1 = float(input("Enter first number: "))
+number2 = float(input("Enter second number: "))
 
-print(final_price)
+print(f"Addition: {number1 + number2}")
+print(f"Subtraction: {number1 - number2}")
+print(f"Multiplication: {number1 * number2}")
+print(f"Division: {number1 / number2}")
