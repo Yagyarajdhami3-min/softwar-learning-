@@ -1,9 +1,4 @@
-name = "yagyaraj dhami"
-age = 23
-message = "I am " + str(age) + "years old. "
-print(message)
+weight = float(input("What is your weight? "))
+height = float(input("What is your height? "))
 
-print("My name is", name, ".") 
-print("I am", age, "years old.")
-print("Hello " + name + ", you are " + str(age) + "years old. ")
-print("Hello,my name is " + name + ", I am " + str(age) +"years old. ")
+print(" I am ", weight, " kg and my height is", height, "meters. ")
