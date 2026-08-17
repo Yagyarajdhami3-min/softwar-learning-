@@ -1,5 +1,5 @@
-age = int(input("How old are you? "))
-if age >= 18:
-    print("You are an adult.")
+temperature = float(input("Enter the temperature in celsius: "))
+if temperature != 22.2:
+    print("The tempature is not 22.2 degree celsius")
 else:
-    print("You are not an adult.")
+    print("The tempature is 22.2 degree celsius")
