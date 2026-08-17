@@ -1,10 +1,9 @@
-print("Hello, World!")
-Name = input("What is you name? ")
-age = input("How old are you? ")
-price = input("How does it cost? ") 
+number1 = int(input("Enter first number"))
+number2 = int(input("Enter second number"))
 
-print("Hello, World!")
-print("My name is ", Name)
-print("I am ", age, " years old.")
-print("It costs ", price, " dollars.")
+print(f"Addition: {number1 + number2}")
+print(f"Subtraction: {number1 - number2}")
+print(f"Multiplication: {number1 * number2}")
+print(f"Division: {number1 / number2}")
+print(f"Percentage: { (number1 / number2) * 100 } % ")
 
